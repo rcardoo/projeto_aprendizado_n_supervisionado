@@ -1,0 +1,12 @@
+achado;consequência
+As 4 partes do mês são cortadas pela estação de destino, não pelo tempo;"integrar as 4 partes; uma parte sozinha dá saldo por estação errado"
+"Dia útil tem dois picos curtos (8h e 17–18h); fim de semana tem uma mancha larga de viagens longas";"existem usos distintos; hora, dia e duração juntos os separam"
+Hora sozinha ou duração sozinha não separam os usos;agrupamento multivariado, não uma regra de corte
+"Membro tem padrão casa–trabalho; avulso, de lazer no fim de semana";member_casual descreve os usos, mas fica fora do modelo
+Ida e volta (3,3%) é longa, de avulso e de fim de semana;duração alta + distância zero já a distinguem
+Duração e distância têm cauda longa (assimetria e curtose altas);"usar log; mediana como medida de centro"
+"O saldo do mês por estação some; o do pico da manhã é forte e tem lado";redistribuição pelo saldo por faixa horária e tipo de uso
+O movimento é concentrado: 10% das estações respondem por 36% das origens e destinos;poucas estações por turno cobrem boa parte do desequilíbrio
+Ausência de estação é estrutural (elétricas soltas, não devolvidas), 0,24%;remover e registrar a perda
+Durações de segundos e de dias, e velocidades impossíveis, não são deslocamentos;cortar em 1 min, 3 h e 40 km/h, e não pelo IQR
+41 estações de Jersey City e Hoboken só aparecem como destino;"manter as viagens; declarar a limitação no saldo"

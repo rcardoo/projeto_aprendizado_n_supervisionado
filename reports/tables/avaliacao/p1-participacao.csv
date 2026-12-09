@@ -1,0 +1,9 @@
+;nome;viagens;participacao;pct_dia_nao_util;hora_mediana;duracao_mediana_min;distancia_mediana_km;pct_membros;pct_eletrica
+G;Trajeto médio de fim de semana, noite;297831;0,0866;1,0;19,0;9,0772;1,1352;0,7515;0,395
+E;Trajeto curto de fim de semana, meio do dia;313852;0,0912;1,0;12,0;6,9204;0,9286;0,7926;0,348
+H;Passeio de fim de semana, tarde;314987;0,0916;1,0;14,0;24,32;3,2402;0,6033;0,4317
+D;Trajeto longo de dia útil, manhã;403116;0,1172;0,0;9,0;16,5974;2,7224;0,8084;0,4664
+A;Trajeto curto de dia útil, manhã;429124;0,1248;0,0;8,0;5,3581;0,8861;0,9124;0,3477
+C;Trajeto curto de dia útil, noite;512595;0,149;0,0;19,0;6,8222;0,9807;0,8472;0,3606
+F;Trajeto longo de dia útil, fim da tarde;568490;0,1653;0,0;17,0;19,33;2,9453;0,7706;0,4635
+B;Trajeto curto de dia útil, tarde;599700;0,1743;0,0;15,0;6,3666;0,8742;0,8637;0,3842

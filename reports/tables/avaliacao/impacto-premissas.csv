@@ -1,0 +1,9 @@
+premissa;valor;fonte
+Preço da anuidade (US$);205,0;tabela de preços do Citi Bike, 2023
+Preço da viagem avulsa (US$);4,49;tabela de preços do Citi Bike, 2023
+Viagens de um casual no mês;3,0;premissa: a base não identifica pessoas
+Conversão da campanha dirigida;0,05;meta do Canvas, seção 4
+Bicicletas por caminhão;30,0;premissa operacional
+Paradas por hora de caminhão;3,0;premissa operacional
+Custo da hora de caminhão (US$);60,0;premissa: motorista + veículo
+Dias úteis no ano;250,0;calendário

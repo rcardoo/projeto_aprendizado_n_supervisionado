@@ -1,0 +1,12 @@
+colunas;decisão;motivo
+hora_inicio;usar no modelo;quando: vira seno e cosseno da hora (23h e 0h são vizinhas)
+dia_semana;usar no modelo;quando: vira fim_de_semana (0/1) — a forma do uso muda no sábado e domingo
+duracao_min;usar no modelo;quanto: em log, pela cauda longa
+distancia_km;usar no modelo;"quanto: em log(1 + km); separa ida e volta e trajeto longo"
+member_casual;reservar;"rótulo de negócio: entraria como vazamento; descreve os usos e acha casuais com perfil de membro"
+rideable_type;reservar;"como: descreve os usos; a escolha da bicicleta depende da oferta na estação"
+start/end_station_name;reservar;onde: soma as viagens de cada uso por estação (redistribuição e expansão)
+start/end_lat, start/end_lng;reservar;"onde: posição da estação no mapa; calcula a distância"
+started_at, ended_at;usar na limpeza;filtram o período e calculam duração, hora e dia
+start_station_id, end_station_id;descartar;"1:1 com o nome; lidos como número perdem o zero final"
+ride_id;descartar;identificador único, sem valor analítico (sem repetição)

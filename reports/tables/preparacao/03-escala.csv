@@ -1,0 +1,6 @@
+;média (original);desvio (original);média (padronizada);desvio (padronizado)
+fim_de_semana;0,269;0,444;0,002;1,001
+hora_sin;-0,347;0,664;0,004;1,002
+hora_cos;-0,259;0,61;0,002;1,001
+log_duracao;2,293;0,862;0,0;1,001
+log_distancia;0,933;0,502;-0,0;0,999

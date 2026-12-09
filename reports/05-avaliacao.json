@@ -1,0 +1,80 @@
+{
+  "decisao": "implantar",
+  "criterios_atendidos": 12,
+  "criterios_total": 12,
+  "criticos_atendidos": 9,
+  "criticos_total": 9,
+  "k": 8,
+  "silhueta": 0.2766,
+  "ari_medio": 0.965,
+  "ari_minimo": 0.9548,
+  "acuracia": 0.9829,
+  "razao_membros": 1.512,
+  "v_cramer_membros": 0.203,
+  "pct_casual_em_uso_membro": 0.4107,
+  "viagens_casuais": 669319,
+  "viagens_casuais_em_uso_membro": 274871,
+  "usos_de_membro": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "usos_de_lazer": [
+    "E",
+    "G",
+    "H"
+  ],
+  "dias_uteis": 22,
+  "tipos": {
+    "A": {
+      "nome": "Trajeto curto de dia útil, manhã",
+      "participacao": 0.1248,
+      "pct_membros": 0.9124
+    },
+    "B": {
+      "nome": "Trajeto curto de dia útil, tarde",
+      "participacao": 0.1743,
+      "pct_membros": 0.8637
+    },
+    "C": {
+      "nome": "Trajeto curto de dia útil, noite",
+      "participacao": 0.149,
+      "pct_membros": 0.8472
+    },
+    "D": {
+      "nome": "Trajeto longo de dia útil, manhã",
+      "participacao": 0.1172,
+      "pct_membros": 0.8084
+    },
+    "E": {
+      "nome": "Trajeto curto de fim de semana, meio do dia",
+      "participacao": 0.0912,
+      "pct_membros": 0.7926
+    },
+    "F": {
+      "nome": "Trajeto longo de dia útil, fim da tarde",
+      "participacao": 0.1653,
+      "pct_membros": 0.7706
+    },
+    "G": {
+      "nome": "Trajeto médio de fim de semana, noite",
+      "participacao": 0.0866,
+      "pct_membros": 0.7515
+    },
+    "H": {
+      "nome": "Passeio de fim de semana, tarde",
+      "participacao": 0.0916,
+      "pct_membros": 0.6033
+    }
+  },
+  "impacto": {
+    "Bicicletas a mover por dia útil (top 20 estações, 2 picos)": "1.842",
+    "Horas de caminhão por dia útil": "13,4",
+    "Custo anual das rotas de pico dirigidas (US$)": "200.000",
+    "Valor anual das retiradas preservadas no pico (US$)": "1.017.546",
+    "Viagens de casuais em usos de membro (mês)": "274.871",
+    "Convertidos no cenário base": "4.581",
+    "Receita de anuidades no cenário base (US$/ano)": "939.143"
+  }
+}

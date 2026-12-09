@@ -1,0 +1,5 @@
+algoritmo;configuracao;k;grupos;menor;maior;silhueta;davies_bouldin;segundos;admitido
+K-Means;k=8, init=k-means++;8;8;0,0877;0,1703;0,2774;1,1499;1,4;True
+Mini Batch K-Means;k=7;7;7;0,0887;0,2488;0,2744;1,2065;0,8;True
+Birch;k=5, limiar=2.0;5;5;0,1731;0,2359;0,2484;1,2671;3,2;True
+Mistura de Gaussianas;k=5, covariância=diag;5;5;0,1035;0,379;0,213;1,5993;4,5;True

@@ -1,0 +1,13 @@
+objetivo;criterio;meta;obtido;atende;critico
+1;Número de tipos de uso;3 a 8;8;True;True
+1;Menor tipo de uso;≥ 3% das viagens;8.7%;True;True
+1;Separação (silhueta);≥ 0.25;0.277;True;True
+1;Estabilidade (ARI em 5 reajustes);≥ 0.8;0.965 (mín. 0.955);True;True
+1;Viagem nova classificável;≥ 85%;98.3%;True;True
+1;Cada tipo descrito por hora, dia, duração e distância;todos;8 de 8;True;True
+1;Saldo por estação e faixa horária, com o uso predominante;manhã e tarde de dia útil;1831 e 1848 estações;True;True
+2;member_casual distingue os tipos de uso;razão ≥ 1.3 e p < 0.05;razão 1.51, p < 0,001;True;True
+2;% de viagens de casuais em usos de membro, medido;medido;41.1%;True;True
+2;Lista das estações com mais casuais de perfil membro;lista;1823 estações;True;False
+3;Mapa das estações pelo uso predominante;mapa;1820 estações;True;False
+3;Perfil de uso por estação;tabela;1820 estações;True;False

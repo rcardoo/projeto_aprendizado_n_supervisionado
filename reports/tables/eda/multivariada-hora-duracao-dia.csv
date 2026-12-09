@@ -1,0 +1,433 @@
+;duracao_min;hora_inicio;pct;painel
+0;<5;0;0,2384;Dia útil
+1;<5;1;0,1394;Dia útil
+2;<5;2;0,0839;Dia útil
+3;<5;3;0,0557;Dia útil
+4;<5;4;0,0745;Dia útil
+5;<5;5;0,2667;Dia útil
+6;<5;6;0,7195;Dia útil
+7;<5;7;1,2995;Dia útil
+8;<5;8;1,6569;Dia útil
+9;<5;9;1,2449;Dia útil
+10;<5;10;0,9044;Dia útil
+11;<5;11;0,9375;Dia útil
+12;<5;12;1,0729;Dia útil
+13;<5;13;1,1724;Dia útil
+14;<5;14;1,3247;Dia útil
+15;<5;15;1,4702;Dia útil
+16;<5;16;1,6075;Dia útil
+17;<5;17;1,9755;Dia útil
+18;<5;18;1,8854;Dia útil
+19;<5;19;1,4376;Dia útil
+20;<5;20;1,0252;Dia útil
+21;<5;21;0,7599;Dia útil
+22;<5;22;0,6038;Dia útil
+23;<5;23;0,4355;Dia útil
+24;5–10;0;0,2698;Dia útil
+25;5–10;1;0,1481;Dia útil
+26;5–10;2;0,0804;Dia útil
+27;5–10;3;0,0524;Dia útil
+28;5–10;4;0,0657;Dia útil
+29;5–10;5;0,2458;Dia útil
+30;5–10;6;0,7266;Dia útil
+31;5–10;7;1,5078;Dia útil
+32;5–10;8;2,2299;Dia útil
+33;5–10;9;1,7063;Dia útil
+34;5–10;10;1,1993;Dia útil
+35;5–10;11;1,2159;Dia útil
+36;5–10;12;1,3922;Dia útil
+37;5–10;13;1,5163;Dia útil
+38;5–10;14;1,6849;Dia útil
+39;5–10;15;1,9262;Dia útil
+40;5–10;16;2,19;Dia útil
+41;5–10;17;2,901;Dia útil
+42;5–10;18;2,7648;Dia útil
+43;5–10;19;2,0919;Dia útil
+44;5–10;20;1,4374;Dia útil
+45;5–10;21;1,0182;Dia útil
+46;5–10;22;0,8246;Dia útil
+47;5–10;23;0,5616;Dia útil
+48;10–15;0;0,1557;Dia útil
+49;10–15;1;0,0786;Dia útil
+50;10–15;2;0,0481;Dia útil
+51;10–15;3;0,0293;Dia útil
+52;10–15;4;0,0294;Dia útil
+53;10–15;5;0,113;Dia útil
+54;10–15;6;0,3469;Dia útil
+55;10–15;7;0,8185;Dia útil
+56;10–15;8;1,2765;Dia útil
+57;10–15;9;0,9517;Dia útil
+58;10–15;10;0,6843;Dia útil
+59;10–15;11;0,7149;Dia útil
+60;10–15;12;0,8096;Dia útil
+61;10–15;13;0,8812;Dia útil
+62;10–15;14;1,0379;Dia útil
+63;10–15;15;1,1891;Dia útil
+64;10–15;16;1,3927;Dia útil
+65;10–15;17;1,9163;Dia útil
+66;10–15;18;1,8231;Dia útil
+67;10–15;19;1,3118;Dia útil
+68;10–15;20;0,9066;Dia útil
+69;10–15;21;0,6272;Dia útil
+70;10–15;22;0,5009;Dia útil
+71;10–15;23;0,3415;Dia útil
+72;15–20;0;0,0893;Dia útil
+73;15–20;1;0,0458;Dia útil
+74;15–20;2;0,0267;Dia útil
+75;15–20;3;0,0165;Dia útil
+76;15–20;4;0,017;Dia útil
+77;15–20;5;0,0517;Dia útil
+78;15–20;6;0,1751;Dia útil
+79;15–20;7;0,4346;Dia útil
+80;15–20;8;0,7041;Dia útil
+81;15–20;9;0,4879;Dia útil
+82;15–20;10;0,3812;Dia útil
+83;15–20;11;0,4157;Dia útil
+84;15–20;12;0,4744;Dia útil
+85;15–20;13;0,5157;Dia útil
+86;15–20;14;0,6245;Dia útil
+87;15–20;15;0,7173;Dia útil
+88;15–20;16;0,8468;Dia útil
+89;15–20;17;1,17;Dia útil
+90;15–20;18;1,1039;Dia útil
+91;15–20;19;0,7686;Dia útil
+92;15–20;20;0,5277;Dia útil
+93;15–20;21;0,3642;Dia útil
+94;15–20;22;0,2899;Dia útil
+95;15–20;23;0,1937;Dia útil
+96;20–30;0;0,0933;Dia útil
+97;20–30;1;0,0487;Dia útil
+98;20–30;2;0,032;Dia útil
+99;20–30;3;0,019;Dia útil
+100;20–30;4;0,0168;Dia útil
+101;20–30;5;0,0425;Dia útil
+102;20–30;6;0,1426;Dia útil
+103;20–30;7;0,4066;Dia útil
+104;20–30;8;0,6254;Dia útil
+105;20–30;9;0,4402;Dia útil
+106;20–30;10;0,3831;Dia útil
+107;20–30;11;0,432;Dia útil
+108;20–30;12;0,5178;Dia útil
+109;20–30;13;0,5593;Dia útil
+110;20–30;14;0,6799;Dia útil
+111;20–30;15;0,7802;Dia útil
+112;20–30;16;0,919;Dia útil
+113;20–30;17;1,2386;Dia útil
+114;20–30;18;1,1213;Dia útil
+115;20–30;19;0,7795;Dia útil
+116;20–30;20;0,5219;Dia útil
+117;20–30;21;0,3516;Dia útil
+118;20–30;22;0,2787;Dia útil
+119;20–30;23;0,1916;Dia útil
+120;30–45;0;0,0522;Dia útil
+121;30–45;1;0,0269;Dia útil
+122;30–45;2;0,0162;Dia útil
+123;30–45;3;0,0101;Dia útil
+124;30–45;4;0,0107;Dia útil
+125;30–45;5;0,0223;Dia útil
+126;30–45;6;0,0656;Dia útil
+127;30–45;7;0,1681;Dia útil
+128;30–45;8;0,2679;Dia útil
+129;30–45;9;0,1956;Dia útil
+130;30–45;10;0,2015;Dia útil
+131;30–45;11;0,249;Dia útil
+132;30–45;12;0,3019;Dia útil
+133;30–45;13;0,3509;Dia útil
+134;30–45;14;0,4197;Dia útil
+135;30–45;15;0,4933;Dia útil
+136;30–45;16;0,5476;Dia útil
+137;30–45;17;0,6947;Dia útil
+138;30–45;18;0,6299;Dia útil
+139;30–45;19;0,4432;Dia útil
+140;30–45;20;0,2829;Dia útil
+141;30–45;21;0,1877;Dia útil
+142;30–45;22;0,1501;Dia útil
+143;30–45;23;0,0966;Dia útil
+144;45–60;0;0,0149;Dia útil
+145;45–60;1;0,008;Dia útil
+146;45–60;2;0,0047;Dia útil
+147;45–60;3;0,0027;Dia útil
+148;45–60;4;0,0022;Dia útil
+149;45–60;5;0,0033;Dia útil
+150;45–60;6;0,0099;Dia útil
+151;45–60;7;0,0289;Dia útil
+152;45–60;8;0,0436;Dia útil
+153;45–60;9;0,0459;Dia útil
+154;45–60;10;0,0572;Dia útil
+155;45–60;11;0,0796;Dia útil
+156;45–60;12;0,0921;Dia útil
+157;45–60;13;0,1061;Dia útil
+158;45–60;14;0,1246;Dia útil
+159;45–60;15;0,1382;Dia útil
+160;45–60;16;0,152;Dia útil
+161;45–60;17;0,1651;Dia útil
+162;45–60;18;0,1526;Dia útil
+163;45–60;19;0,1127;Dia útil
+164;45–60;20;0,0679;Dia útil
+165;45–60;21;0,0459;Dia útil
+166;45–60;22;0,0391;Dia útil
+167;45–60;23;0,0239;Dia útil
+168;1–3 h;0;0,0108;Dia útil
+169;1–3 h;1;0,0081;Dia útil
+170;1–3 h;2;0,0046;Dia útil
+171;1–3 h;3;0,0023;Dia útil
+172;1–3 h;4;0,0022;Dia útil
+173;1–3 h;5;0,0042;Dia útil
+174;1–3 h;6;0,0113;Dia útil
+175;1–3 h;7;0,0204;Dia útil
+176;1–3 h;8;0,0304;Dia útil
+177;1–3 h;9;0,0378;Dia útil
+178;1–3 h;10;0,0601;Dia útil
+179;1–3 h;11;0,0778;Dia útil
+180;1–3 h;12;0,0854;Dia útil
+181;1–3 h;13;0,0957;Dia útil
+182;1–3 h;14;0,1063;Dia útil
+183;1–3 h;15;0,1172;Dia útil
+184;1–3 h;16;0,1147;Dia útil
+185;1–3 h;17;0,1138;Dia útil
+186;1–3 h;18;0,0983;Dia útil
+187;1–3 h;19;0,0721;Dia útil
+188;1–3 h;20;0,044;Dia útil
+189;1–3 h;21;0,0305;Dia útil
+190;1–3 h;22;0,0243;Dia útil
+191;1–3 h;23;0,0178;Dia útil
+192;>3 h;0;0,0029;Dia útil
+193;>3 h;1;0,0021;Dia útil
+194;>3 h;2;0,002;Dia útil
+195;>3 h;3;0,0006;Dia útil
+196;>3 h;4;0,0008;Dia útil
+197;>3 h;5;0,0016;Dia útil
+198;>3 h;6;0,0042;Dia útil
+199;>3 h;7;0,0071;Dia útil
+200;>3 h;8;0,0088;Dia útil
+201;>3 h;9;0,0116;Dia útil
+202;>3 h;10;0,0108;Dia útil
+203;>3 h;11;0,0101;Dia útil
+204;>3 h;12;0,0127;Dia útil
+205;>3 h;13;0,0128;Dia útil
+206;>3 h;14;0,0139;Dia útil
+207;>3 h;15;0,0168;Dia útil
+208;>3 h;16;0,0151;Dia útil
+209;>3 h;17;0,0189;Dia útil
+210;>3 h;18;0,0158;Dia útil
+211;>3 h;19;0,0127;Dia útil
+212;>3 h;20;0,0087;Dia útil
+213;>3 h;21;0,0065;Dia útil
+214;>3 h;22;0,0055;Dia útil
+215;>3 h;23;0,0048;Dia útil
+0;<5;0;0,4168;Fim de semana
+1;<5;1;0,3176;Fim de semana
+2;<5;2;0,2179;Fim de semana
+3;<5;3;0,1488;Fim de semana
+4;<5;4;0,1041;Fim de semana
+5;<5;5;0,1177;Fim de semana
+6;<5;6;0,236;Fim de semana
+7;<5;7;0,407;Fim de semana
+8;<5;8;0,674;Fim de semana
+9;<5;9;0,8998;Fim de semana
+10;<5;10;1,0804;Fim de semana
+11;<5;11;1,1863;Fim de semana
+12;<5;12;1,2333;Fim de semana
+13;<5;13;1,246;Fim de semana
+14;<5;14;1,2427;Fim de semana
+15;<5;15;1,2436;Fim de semana
+16;<5;16;1,2278;Fim de semana
+17;<5;17;1,2158;Fim de semana
+18;<5;18;1,2192;Fim de semana
+19;<5;19;1,084;Fim de semana
+20;<5;20;0,8374;Fim de semana
+21;<5;21;0,6319;Fim de semana
+22;<5;22;0,5427;Fim de semana
+23;<5;23;0,4618;Fim de semana
+24;5–10;0;0,6224;Fim de semana
+25;5–10;1;0,4486;Fim de semana
+26;5–10;2;0,2924;Fim de semana
+27;5–10;3;0,1817;Fim de semana
+28;5–10;4;0,1133;Fim de semana
+29;5–10;5;0,1094;Fim de semana
+30;5–10;6;0,2163;Fim de semana
+31;5–10;7;0,4103;Fim de semana
+32;5–10;8;0,7569;Fim de semana
+33;5–10;9;1,1637;Fim de semana
+34;5–10;10;1,4279;Fim de semana
+35;5–10;11;1,6575;Fim de semana
+36;5–10;12;1,7828;Fim de semana
+37;5–10;13;1,775;Fim de semana
+38;5–10;14;1,7754;Fim de semana
+39;5–10;15;1,753;Fim de semana
+40;5–10;16;1,7777;Fim de semana
+41;5–10;17;1,7428;Fim de semana
+42;5–10;18;1,7105;Fim de semana
+43;5–10;19;1,5256;Fim de semana
+44;5–10;20;1,1742;Fim de semana
+45;5–10;21;0,8649;Fim de semana
+46;5–10;22;0,7333;Fim de semana
+47;5–10;23;0,6267;Fim de semana
+48;10–15;0;0,419;Fim de semana
+49;10–15;1;0,2854;Fim de semana
+50;10–15;2;0,1904;Fim de semana
+51;10–15;3;0,1079;Fim de semana
+52;10–15;4;0,0673;Fim de semana
+53;10–15;5;0,0627;Fim de semana
+54;10–15;6;0,1219;Fim de semana
+55;10–15;7;0,2322;Fim de semana
+56;10–15;8;0,4197;Fim de semana
+57;10–15;9;0,6524;Fim de semana
+58;10–15;10;0,9077;Fim de semana
+59;10–15;11;1,1007;Fim de semana
+60;10–15;12;1,2686;Fim de semana
+61;10–15;13;1,3315;Fim de semana
+62;10–15;14;1,3404;Fim de semana
+63;10–15;15;1,3517;Fim de semana
+64;10–15;16;1,3551;Fim de semana
+65;10–15;17;1,2852;Fim de semana
+66;10–15;18;1,2727;Fim de semana
+67;10–15;19;1,1351;Fim de semana
+68;10–15;20;0,8427;Fim de semana
+69;10–15;21;0,6015;Fim de semana
+70;10–15;22;0,4994;Fim de semana
+71;10–15;23;0,4257;Fim de semana
+72;15–20;0;0,2395;Fim de semana
+73;15–20;1;0,1566;Fim de semana
+74;15–20;2;0,1049;Fim de semana
+75;15–20;3;0,0667;Fim de semana
+76;15–20;4;0,0397;Fim de semana
+77;15–20;5;0,0327;Fim de semana
+78;15–20;6;0,0696;Fim de semana
+79;15–20;7;0,1332;Fim de semana
+80;15–20;8;0,2364;Fim de semana
+81;15–20;9;0,3951;Fim de semana
+82;15–20;10;0,5481;Fim de semana
+83;15–20;11;0,7329;Fim de semana
+84;15–20;12;0,8397;Fim de semana
+85;15–20;13;0,9232;Fim de semana
+86;15–20;14;0,945;Fim de semana
+87;15–20;15;0,949;Fim de semana
+88;15–20;16;0,9696;Fim de semana
+89;15–20;17;0,9102;Fim de semana
+90;15–20;18;0,8759;Fim de semana
+91;15–20;19;0,7602;Fim de semana
+92;15–20;20;0,538;Fim de semana
+93;15–20;21;0,3831;Fim de semana
+94;15–20;22;0,3173;Fim de semana
+95;15–20;23;0,2581;Fim de semana
+96;20–30;0;0,249;Fim de semana
+97;20–30;1;0,1696;Fim de semana
+98;20–30;2;0,1045;Fim de semana
+99;20–30;3;0,0603;Fim de semana
+100;20–30;4;0,0441;Fim de semana
+101;20–30;5;0,0382;Fim de semana
+102;20–30;6;0,0699;Fim de semana
+103;20–30;7;0,1297;Fim de semana
+104;20–30;8;0,241;Fim de semana
+105;20–30;9;0,4079;Fim de semana
+106;20–30;10;0,6279;Fim de semana
+107;20–30;11;0,8761;Fim de semana
+108;20–30;12;1,0469;Fim de semana
+109;20–30;13;1,1775;Fim de semana
+110;20–30;14;1,2455;Fim de semana
+111;20–30;15;1,2759;Fim de semana
+112;20–30;16;1,2383;Fim de semana
+113;20–30;17;1,1487;Fim de semana
+114;20–30;18;1,0698;Fim de semana
+115;20–30;19;0,8664;Fim de semana
+116;20–30;20;0,6098;Fim de semana
+117;20–30;21;0,4279;Fim de semana
+118;20–30;22;0,3418;Fim de semana
+119;20–30;23;0,2817;Fim de semana
+120;30–45;0;0,135;Fim de semana
+121;30–45;1;0,0887;Fim de semana
+122;30–45;2;0,0528;Fim de semana
+123;30–45;3;0,0374;Fim de semana
+124;30–45;4;0,0224;Fim de semana
+125;30–45;5;0,02;Fim de semana
+126;30–45;6;0,0367;Fim de semana
+127;30–45;7;0,0656;Fim de semana
+128;30–45;8;0,1259;Fim de semana
+129;30–45;9;0,2437;Fim de semana
+130;30–45;10;0,3863;Fim de semana
+131;30–45;11;0,5506;Fim de semana
+132;30–45;12;0,7011;Fim de semana
+133;30–45;13;0,8063;Fim de semana
+134;30–45;14;0,8879;Fim de semana
+135;30–45;15;0,9015;Fim de semana
+136;30–45;16;0,8545;Fim de semana
+137;30–45;17;0,8046;Fim de semana
+138;30–45;18;0,6964;Fim de semana
+139;30–45;19;0,5849;Fim de semana
+140;30–45;20;0,3724;Fim de semana
+141;30–45;21;0,2454;Fim de semana
+142;30–45;22;0,1976;Fim de semana
+143;30–45;23;0,1559;Fim de semana
+144;45–60;0;0,0369;Fim de semana
+145;45–60;1;0,0221;Fim de semana
+146;45–60;2;0,0146;Fim de semana
+147;45–60;3;0,0093;Fim de semana
+148;45–60;4;0,0078;Fim de semana
+149;45–60;5;0,0046;Fim de semana
+150;45–60;6;0,0106;Fim de semana
+151;45–60;7;0,0199;Fim de semana
+152;45–60;8;0,0354;Fim de semana
+153;45–60;9;0,0744;Fim de semana
+154;45–60;10;0,1221;Fim de semana
+155;45–60;11;0,2096;Fim de semana
+156;45–60;12;0,2354;Fim de semana
+157;45–60;13;0,266;Fim de semana
+158;45–60;14;0,3025;Fim de semana
+159;45–60;15;0,313;Fim de semana
+160;45–60;16;0,2719;Fim de semana
+161;45–60;17;0,2537;Fim de semana
+162;45–60;18;0,2162;Fim de semana
+163;45–60;19;0,1651;Fim de semana
+164;45–60;20;0,1135;Fim de semana
+165;45–60;21;0,074;Fim de semana
+166;45–60;22;0,06;Fim de semana
+167;45–60;23;0,0451;Fim de semana
+168;1–3 h;0;0,0286;Fim de semana
+169;1–3 h;1;0,0166;Fim de semana
+170;1–3 h;2;0,0142;Fim de semana
+171;1–3 h;3;0,0064;Fim de semana
+172;1–3 h;4;0,0059;Fim de semana
+173;1–3 h;5;0,0064;Fim de semana
+174;1–3 h;6;0,0101;Fim de semana
+175;1–3 h;7;0,0234;Fim de semana
+176;1–3 h;8;0,0503;Fim de semana
+177;1–3 h;9;0,0856;Fim de semana
+178;1–3 h;10;0,1382;Fim de semana
+179;1–3 h;11;0,2024;Fim de semana
+180;1–3 h;12;0,2426;Fim de semana
+181;1–3 h;13;0,2755;Fim de semana
+182;1–3 h;14;0,2955;Fim de semana
+183;1–3 h;15;0,2751;Fim de semana
+184;1–3 h;16;0,256;Fim de semana
+185;1–3 h;17;0,2089;Fim de semana
+186;1–3 h;18;0,1787;Fim de semana
+187;1–3 h;19;0,1282;Fim de semana
+188;1–3 h;20;0,0742;Fim de semana
+189;1–3 h;21;0,0516;Fim de semana
+190;1–3 h;22;0,0406;Fim de semana
+191;1–3 h;23;0,0368;Fim de semana
+192;>3 h;0;0,0101;Fim de semana
+193;>3 h;1;0,0088;Fim de semana
+194;>3 h;2;0,0045;Fim de semana
+195;>3 h;3;0,0043;Fim de semana
+196;>3 h;4;0,0033;Fim de semana
+197;>3 h;5;0,0025;Fim de semana
+198;>3 h;6;0,003;Fim de semana
+199;>3 h;7;0,006;Fim de semana
+200;>3 h;8;0,0095;Fim de semana
+201;>3 h;9;0,0176;Fim de semana
+202;>3 h;10;0,0229;Fim de semana
+203;>3 h;11;0,0298;Fim de semana
+204;>3 h;12;0,0339;Fim de semana
+205;>3 h;13;0,0376;Fim de semana
+206;>3 h;14;0,0326;Fim de semana
+207;>3 h;15;0,0327;Fim de semana
+208;>3 h;16;0,0286;Fim de semana
+209;>3 h;17;0,0241;Fim de semana
+210;>3 h;18;0,0231;Fim de semana
+211;>3 h;19;0,0212;Fim de semana
+212;>3 h;20;0,0192;Fim de semana
+213;>3 h;21;0,0123;Fim de semana
+214;>3 h;22;0,0107;Fim de semana
+215;>3 h;23;0,0076;Fim de semana

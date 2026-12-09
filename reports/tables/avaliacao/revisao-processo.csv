@@ -1,0 +1,11 @@
+item;situação;evidência ou consequência
+Integração das 4 partes;conferida;total do manifesto e ride_id sem repetição (assert, notebook 02)
+Variáveis de uso;conferidas;hora no círculo, Memorial Day como dia não útil (assert, notebook 03)
+Vazamento de rótulo;evitado;"member_casual fora do modelo; usado só para descrever"
+Escolha do algoritmo;regra declarada antes;admissão + maior silhueta, 4 algoritmos de 3 famílias
+Escolha de k;dois critérios;silhueta (04-0) e cotovelo (04-1)
+Generalização;medida;estabilidade em 5 reajustes e classificação de 20% deixados de fora
+Saldo de redistribuição;limitado;é saldo de viagens, não ocupação de docas (sem o feed GBFS)
+Pessoas × viagens;limitado;a base não identifica usuários: conversão estimada por premissa
+Período;limitado;só maio de 2023: inverno e férias podem ter outros usos
+Jersey City e Hoboken;limitado;"origens em outro arquivo; 41 estações só como destino"

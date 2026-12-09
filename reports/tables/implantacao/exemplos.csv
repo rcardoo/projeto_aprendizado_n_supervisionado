@@ -1,0 +1,9 @@
+viagem;inicio;duracao_min;distancia_km;tipo_de_uso;nome;razao_fronteira;revisar
+Segunda, 8h15 — 6 min, 1,2 km;2023-06-05 08:15;6;1,2;A;Trajeto curto de dia útil, manhã;0,268;False
+Quarta, 17h40 — 22 min, 4,5 km;2023-06-07 17:40;22;4,5;F;Trajeto longo de dia útil, fim da tarde;0,261;False
+Terça, 13h00 — 9 min, 1,0 km;2023-06-06 13:00;9;1,0;B;Trajeto curto de dia útil, tarde;0,651;False
+Quinta, 21h30 — 8 min, 1,5 km;2023-06-08 21:30;8;1,5;C;Trajeto curto de dia útil, noite;0,358;False
+Sábado, 15h00 — 40 min, ida e volta;2023-06-10 15:00;40;0,0;E;Trajeto curto de fim de semana, meio do dia;0,871;False
+Domingo, 11h00 — 12 min, 1,8 km;2023-06-11 11:00;12;1,8;E;Trajeto curto de fim de semana, meio do dia;0,664;False
+Sexta, 23h50 — 7 min, 1,1 km;2023-06-09 23:50;7;1,1;C;Trajeto curto de dia útil, noite;0,488;False
+4 de julho (feriado), 10h — 30 min, 3 km;2023-07-04 10:00;30;3,0;H;Passeio de fim de semana, tarde;0,677;False

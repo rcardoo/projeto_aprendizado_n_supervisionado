@@ -1,0 +1,9 @@
+regra;motivo;antes;removidas;depois;pct_removido
+1. integrar as 4 partes;cada parte é cortada pela estação de destino;3453144;0;3453144;0,0
+2. início em maio de 2023;viagens de março e abril não são o movimento do mês;3453144;163;3452981;0,005
+3. com estação de origem e de destino;sem estação não há onde contar a viagem;3452981;7758;3445223;0,225
+4. coordenadas na área de operação;coordenada (0, 0) é erro de registro;3445223;0;3445223;0,0
+5. duração de 1 min a 3 h;"segundos = desistência; horas a fio = falha de devolução";3445223;5377;3439846;0,156
+5b. velocidade até 40 km/h;acima disso a coordenada está errada;3439846;26;3439820;0,001
+6. sem estação de oficina ou depósito;movimento interno da operação, não do público;3439820;125;3439695;0,004
+7. selecionar 12 colunas e tipar;colunas que sustentam os objetivos;3439695;0;3439695;0,0

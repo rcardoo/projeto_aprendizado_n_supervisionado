@@ -1,0 +1,81 @@
+tipo_de_uso;posicao;estacao_saida;saidas;estacao_chegada;chegadas
+A · Trajeto curto de dia útil, manhã;1;W 21 St & 6 Ave;1992;North Moore St & Greenwich St;2894
+A · Trajeto curto de dia útil, manhã;2;W 31 St & 7 Ave;1953;W 21 St & 6 Ave;2356
+A · Trajeto curto de dia útil, manhã;3;6 Ave & W 33 St;1869;Greenwich St & Hubert St;2003
+A · Trajeto curto de dia útil, manhã;4;8 Ave & W 16 St;1677;E 47 St & Park Ave;1973
+A · Trajeto curto de dia útil, manhã;5;Broadway & W 58 St;1632;Broadway & E 14 St;1963
+A · Trajeto curto de dia útil, manhã;6;E 40 St & Park Ave;1590;Broadway & W 25 St;1918
+A · Trajeto curto de dia útil, manhã;7;E 33 St & 1 Ave;1527;E 33 St & 1 Ave;1870
+A · Trajeto curto de dia útil, manhã;8;Christopher St & Greenwich St;1510;Broadway & E 21 St;1777
+A · Trajeto curto de dia útil, manhã;9;E 47 St & Park Ave;1506;8 Ave & W 16 St;1760
+A · Trajeto curto de dia útil, manhã;10;University Pl & E 14 St;1475;E 17 St & Broadway;1729
+B · Trajeto curto de dia útil, tarde;1;North Moore St & Greenwich St;3560;W 21 St & 6 Ave;3111
+B · Trajeto curto de dia útil, tarde;2;W 21 St & 6 Ave;2919;W 31 St & 7 Ave;3058
+B · Trajeto curto de dia útil, tarde;3;University Pl & E 14 St;2663;W 41 St & 8 Ave;3056
+B · Trajeto curto de dia útil, tarde;4;Greenwich St & Hubert St;2497;University Pl & E 14 St;2646
+B · Trajeto curto de dia útil, tarde;5;Broadway & W 25 St;2399;6 Ave & W 33 St;2624
+B · Trajeto curto de dia útil, tarde;6;E 17 St & Broadway;2307;Greenwich St & Hubert St;2348
+B · Trajeto curto de dia útil, tarde;7;Broadway & E 14 St;2295;North Moore St & Greenwich St;2286
+B · Trajeto curto de dia útil, tarde;8;Broadway & E 21 St;2043;Broadway & W 25 St;2276
+B · Trajeto curto de dia útil, tarde;9;Ave A & E 14 St;1950;Broadway & E 14 St;2222
+B · Trajeto curto de dia útil, tarde;10;6 Ave & W 33 St;1910;E 17 St & Broadway;2078
+C · Trajeto curto de dia útil, noite;1;Broadway & E 14 St;2474;Ave A & E 14 St;1963
+C · Trajeto curto de dia útil, noite;2;Ave A & E 14 St;2102;11 Ave & W 41 St;1957
+C · Trajeto curto de dia útil, noite;3;W 21 St & 6 Ave;2043;Broadway & E 14 St;1867
+C · Trajeto curto de dia útil, noite;4;6 Ave & W 33 St;1977;University Pl & E 14 St;1848
+C · Trajeto curto de dia útil, noite;5;University Pl & E 14 St;1968;6 Ave & W 33 St;1830
+C · Trajeto curto de dia útil, noite;6;11 Ave & W 41 St;1850;W 21 St & 6 Ave;1747
+C · Trajeto curto de dia útil, noite;7;Cooper Square & Astor Pl;1679;9 Ave & W 22 St;1695
+C · Trajeto curto de dia útil, noite;8;W 31 St & 7 Ave;1622;1 Ave & E 16 St;1654
+C · Trajeto curto de dia útil, noite;9;E 17 St & Broadway;1608;W 43 St & 10 Ave;1577
+C · Trajeto curto de dia útil, noite;10;E 1 St & 1 Ave;1515;West St & Chambers St;1546
+D · Trajeto longo de dia útil, manhã;1;1 Ave & E 68 St;1938;1 Ave & E 68 St;3108
+D · Trajeto longo de dia útil, manhã;2;Grand Army Plaza & Central Park S;1755;E 47 St & Park Ave;2091
+D · Trajeto longo de dia útil, manhã;3;12 Ave & W 40 St;1730;Grand Army Plaza & Central Park S;2037
+D · Trajeto longo de dia útil, manhã;4;West St & Chambers St;1470;10 Ave & W 14 St;1932
+D · Trajeto longo de dia útil, manhã;5;West End Ave & W 60 St;1463;Broadway & W 58 St;1791
+D · Trajeto longo de dia útil, manhã;6;E 72 St & York Ave;1398;7 Ave & Central Park South;1770
+D · Trajeto longo de dia útil, manhã;7;Central Park S & 6 Ave;1387;West St & Chambers St;1754
+D · Trajeto longo de dia útil, manhã;8;Broadway & W 58 St;1383;E 40 St & Park Ave;1666
+D · Trajeto longo de dia útil, manhã;9;Central Park W & W 91 St;1346;West St & Liberty St;1657
+D · Trajeto longo de dia útil, manhã;10;7 Ave & Central Park South;1268;5 Ave & E 87 St;1636
+E · Trajeto curto de fim de semana, meio do dia;1;W 21 St & 6 Ave;1386;Broadway & E 14 St;1474
+E · Trajeto curto de fim de semana, meio do dia;2;Broadway & E 14 St;1349;W 21 St & 6 Ave;1473
+E · Trajeto curto de fim de semana, meio do dia;3;E 17 St & Broadway;1170;E 17 St & Broadway;1280
+E · Trajeto curto de fim de semana, meio do dia;4;Ave A & E 14 St;1048;5 Ave & E 72 St;1149
+E · Trajeto curto de fim de semana, meio do dia;5;Broadway & W 58 St;1045;Broadway & W 58 St;1107
+E · Trajeto curto de fim de semana, meio do dia;6;5 Ave & E 72 St;1008;Columbus Ave & W 72 St;1100
+E · Trajeto curto de fim de semana, meio do dia;7;9 Ave & W 22 St;993;Broadway & W 25 St;1035
+E · Trajeto curto de fim de semana, meio do dia;8;Broadway & W 61 St;978;7 Ave & Central Park South;1035
+E · Trajeto curto de fim de semana, meio do dia;9;11 Ave & W 41 St;950;Broadway & W 61 St;1031
+E · Trajeto curto de fim de semana, meio do dia;10;Central Park West & W 72 St;944;Ave A & E 14 St;1025
+F · Trajeto longo de dia útil, fim da tarde;1;West St & Chambers St;4035;West St & Chambers St;3637
+F · Trajeto longo de dia útil, fim da tarde;2;10 Ave & W 14 St;3043;12 Ave & W 40 St;2855
+F · Trajeto longo de dia útil, fim da tarde;3;12 Ave & W 40 St;2940;10 Ave & W 14 St;2790
+F · Trajeto longo de dia útil, fim da tarde;4;Vesey Pl & River Terrace;2531;West St & Liberty St;2208
+F · Trajeto longo de dia útil, fim da tarde;5;West St & Liberty St;2415;Riverside Blvd & W 67 St;2125
+F · Trajeto longo de dia útil, fim da tarde;6;1 Ave & E 68 St;2362;11 Ave & W 41 St;2010
+F · Trajeto longo de dia útil, fim da tarde;7;Broadway & W 58 St;2094;Broadway & W 58 St;1958
+F · Trajeto longo de dia útil, fim da tarde;8;W 41 St & 8 Ave;2059;West End Ave & W 60 St;1920
+F · Trajeto longo de dia útil, fim da tarde;9;Pier 40 - Hudson River Park;2046;Broadway & W 61 St;1913
+F · Trajeto longo de dia útil, fim da tarde;10;Broadway & W 61 St;2019;W 22 St & 10 Ave;1866
+G · Trajeto médio de fim de semana, noite;1;Broadway & E 14 St;1309;11 Ave & W 41 St;1056
+G · Trajeto médio de fim de semana, noite;2;6 Ave & W 33 St;1017;Broadway & E 14 St;1034
+G · Trajeto médio de fim de semana, noite;3;W 21 St & 6 Ave;992;Ave A & E 14 St;969
+G · Trajeto médio de fim de semana, noite;4;Ave A & E 14 St;975;W 21 St & 6 Ave;957
+G · Trajeto médio de fim de semana, noite;5;Pier 40 - Hudson River Park;973;9 Ave & W 22 St;927
+G · Trajeto médio de fim de semana, noite;6;10 Ave & W 14 St;945;6 Ave & W 33 St;875
+G · Trajeto médio de fim de semana, noite;7;Broadway & W 58 St;916;Pier 40 - Hudson River Park;868
+G · Trajeto médio de fim de semana, noite;8;7 Ave & Central Park South;892;10 Ave & W 28 St;817
+G · Trajeto médio de fim de semana, noite;9;Cleveland Pl & Spring St;863;1 Ave & E 18 St;814
+G · Trajeto médio de fim de semana, noite;10;7 Ave S & Bleecker St;810;University Pl & E 14 St;811
+H · Passeio de fim de semana, tarde;1;12 Ave & W 40 St;2741;12 Ave & W 40 St;2710
+H · Passeio de fim de semana, tarde;2;10 Ave & W 14 St;2353;10 Ave & W 14 St;2609
+H · Passeio de fim de semana, tarde;3;7 Ave & Central Park South;2094;7 Ave & Central Park South;2202
+H · Passeio de fim de semana, tarde;4;West St & Liberty St;1627;West St & Liberty St;1887
+H · Passeio de fim de semana, tarde;5;Pier 40 - Hudson River Park;1606;5 Ave & E 87 St;1753
+H · Passeio de fim de semana, tarde;6;Broadway & W 58 St;1597;Broadway & W 58 St;1687
+H · Passeio de fim de semana, tarde;7;West St & Chambers St;1556;Pier 40 - Hudson River Park;1665
+H · Passeio de fim de semana, tarde;8;Central Park West & W 68 St;1546;West St & Chambers St;1660
+H · Passeio de fim de semana, tarde;9;Grand Army Plaza & Central Park S;1524;Central Park West & W 68 St;1657
+H · Passeio de fim de semana, tarde;10;5 Ave & E 87 St;1508;Central Park West & W 72 St;1596
