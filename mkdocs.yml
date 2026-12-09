@@ -1,9 +1,7 @@
 site_name: Tipos de uso da Citi Bike — maio de 2023
 site_description: CRISP-DM aplicado às viagens do Citi Bike de maio de 2023 — que tipos de uso da bicicleta existem, e onde e quando cada um acontece
-# Preencha com o endereço do repositório remoto quando ele for criado
-# site_url: https://github.com/<usuario>/tipos-de-uso-citibike
-# repo_url: https://github.com/<usuario>/tipos-de-uso-citibike
-# repo_name: tipos-de-uso-citibike
+repo_url: https://github.com/rcardoo/projeto_aprendizado_n_supervisionado
+repo_name: projeto_aprendizado_n_supervisionado
 
 nav:
   - Descrição do projeto: index.md

@@ -18,7 +18,7 @@ de dois dias.
 ### Entregas por fase
 
 ???+ abstract "Fase 1: Preparação do ambiente"
-    - [ ] Criar repositório no GitHub (a cargo da implementação: Pablo Magalhães Holanda)
+    - [x] Criar repositório no GitHub ([rcardoo/projeto_aprendizado_n_supervisionado](https://github.com/rcardoo/projeto_aprendizado_n_supervisionado))
     - [x] Instalar ferramentas do projeto
 
 ???+ abstract "Fase 2: Entendimento de negócio"

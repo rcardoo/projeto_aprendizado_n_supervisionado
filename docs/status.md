@@ -1,7 +1,7 @@
 # Status do projeto
 
 ???+ abstract "Fase 1: Preparação do ambiente"
-    - [ ] Criar repositório GitHub (a cargo de Pablo Magalhães Holanda)
+    - [x] Criar repositório GitHub ([rcardoo/projeto_aprendizado_n_supervisionado](https://github.com/rcardoo/projeto_aprendizado_n_supervisionado))
     - [x] Instalar ferramentas do projeto
     
 
